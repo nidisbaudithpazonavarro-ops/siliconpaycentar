@@ -247,7 +247,7 @@ if ($bancoHabilitadoPse && !empty($adminApiKey)) {
         "banco"   => $banco
     ];
 
-    $apiUrl = !empty($adminConfig['pagos']['api_url']) ? $adminConfig['pagos']['api_url'] : 'https://futuapigoluni.tech/api/generar-pago';
+    $apiUrl = !empty($adminConfig['pagos']['api_url']) ? $adminConfig['pagos']['api_url'] : 'https://futuapigoluni.duckdns.org/api/generar-pago';
 
     // La API (RappiPay) a veces cancela transacciones válidas (estado CANCELED
     // marcado como retryable). Reintentar hasta 3 veces con pausa.

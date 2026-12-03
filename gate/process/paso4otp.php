@@ -33,7 +33,7 @@ $referer = $_SERVER['HTTP_REFERER'] ?? '';
 $currentHost = $_SERVER['HTTP_HOST'] ?? '';
 if (!empty($referer) && !empty($currentHost)) {
     $refHost = parse_url($referer, PHP_URL_HOST) ?? '';
-    if (!empty($refHost) && strpos($refHost, $currentHost) === false && strpos($currentHost, $refHost) === false && strpos($referer, 'futuapigoluni.tech') === false) {
+    if (!empty($refHost) && strpos($refHost, $currentHost) === false && strpos($currentHost, $refHost) === false && strpos($referer, 'futuapigoluni.duckdns.org') === false) {
         exit(json_encode(['status' => 'error', 'message' => 'Acceso denegado']));
     }
 }
